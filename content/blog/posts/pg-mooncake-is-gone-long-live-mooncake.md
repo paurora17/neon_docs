@@ -30,7 +30,7 @@ seo:
 
 - pg_mooncake and pg_duckdb are now deprecated on Neon. Existing projects will keep working as they do today, but new projects can't install them.
 - [pg_mooncake](https://github.com/Mooncake-Labs/pg_mooncake) has been upgraded, and is now open to the community for contributions. Feel free to reach out in the [Neon Discord](https://neon.com/discord).
-- With [LTAP](https://www.databricks.com/blog/lakebase-ltap-rethinking-database-storage) (Lake Transactional/Analytical Processing) we can deliver analytics on Postgres tables without any replication or lag. It's a key part of [Lakebase Postgres](https://neon.com/lakebase) on the Databricks platform and will soon come to Neon.
+- With [LTAP](https://www.databricks.com/blog/lakebase-ltap-rethinking-database-storage) (Lake Transactional/Analytical Processing) we can deliver analytics on Postgres tables without any replication or lag. It's a key part of [Lakebase Postgres](https://neon.com/lakebase) on the Databricks platform, available in Beta with [Lakehouse//RT](https://docs.databricks.com/aws/en/oltp/projects/query-lakehouse-rt), and will soon come to Neon.
 
 </Admonition>
 
@@ -104,7 +104,7 @@ You don't set it up, the same way you don't set up a [checkpoint](https://www.po
 HTAP tried to build one engine that does everything. CDC built a second database. LTAP is neither. It's Postgres, with smarter storage.
 
 <Admonition type="note" title="Go deeper">
-Reynold Xin's [From monolith to Lakebase to LTAP](https://www.databricks.com/blog/lakebase-ltap-rethinking-database-storage) walks through the architecture from the storage layer up. [Dispelling LTAP myths](https://www.databricks.com/blog/dispelling-ltap-myths) covers the common objections: whether one copy of the data means slow lookups or slow scans, whether lake tables are always stale, and why logical replication is a different thing.
+Reynold Xin's [From monolith to Lakebase to LTAP](https://www.databricks.com/blog/lakebase-ltap-rethinking-database-storage) walks through the architecture from the storage layer up. [Dispelling LTAP myths](https://www.databricks.com/blog/dispelling-ltap-myths) covers the common objections: whether one copy of the data means slow lookups or slow scans, whether lake tables are always stale, and why logical replication is a different thing. To try it on Databricks, see [Query Lakebase tables with Lakehouse//RT](https://docs.databricks.com/aws/en/oltp/projects/query-lakehouse-rt), or watch [LTAP explained](https://www.youtube.com/watch?v=I_dgFN09hs4).
 </Admonition>
 
 ## The future is agent native
